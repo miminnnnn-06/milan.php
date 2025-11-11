@@ -1,0 +1,32 @@
+/* Mengubah warna latar belakang body */
+body {
+  background-color: #f0f8ff; /* Warna AliceBlue */
+  color: #333; /* Warna teks abu-abu gelap */
+}
+
+/* Mengubah warna header */
+header {
+  background-color: #007bff; /* Warna Biru */
+  color: white; /* Warna teks putih */
+}
+
+/* Mengubah warna tombol (button) */
+.btn-primary {
+  background-color: #28a745; /* Warna Hijau */
+  color: white;
+  border-color: #28a745;
+}
+
+.btn-primary:hover {
+  background-color: #218838; /* Warna Hijau lebih gelap saat dihover */
+  border-color: #218838;
+}
+
+/* Mengubah warna link (anchor) */
+a {
+  color: #007bff; /* Warna Biru */
+}
+
+a:hover {
+  color: #0056b3; /* Warna Biru lebih gelap saat dihover */
+}
